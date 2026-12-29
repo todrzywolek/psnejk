@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><title>Głupawka</title>
+<meta name="claude:search" content="Gra zręcznościowa na telefon w stylu Pac-Mana: bokser zjada chrupki w pokojach-labiryntach i ucieka robotom odkurzającym. Trójwymiarowa, kolorowa, sterowana przeciąganiem palca.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="style.css"></head>
+<body class="menu"><canvas id="c"></canvas>
+<div id="hud" style="flex-wrap:wrap"><span class="score" id="score">0</span><span class="sp"></span><span class="lives" id="lives"></span><button class="ic" id="mute"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9zM16 8a5 5 0 0 1 0 8zM17 3.500a9 9 0 0 1 0 17v-2.500a6.500 6.500 0 0 0 0-12z"/></svg></button><button class="ic" id="pause" aria-label="Pauza"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="5" height="16" rx="2"/><rect x="14" y="4" width="5" height="16" rx="2"/></svg></button>
+<div style="flex:0 0 100%;display:flex;gap:10px;align-items:center;margin-top:-2px"><span id="stage"></span><div class="bar"><i id="xp"></i></div><span id="lvl"></span></div></div>
+<div id="fx"></div><div id="panel"></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script><script src="js/models.js"></script><script src="js/core.js"></script><script src="js/wariant-1.js"></script></body></html>

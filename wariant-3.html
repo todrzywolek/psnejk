@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><title>Tylko nie kąpiel!</title>
+<meta name="claude:search" content="Niekończąca się gra zręcznościowa na telefon w stylu Pac-Mana: bokser ucieka w górę labiryntu przed pianą z wanny, zbiera chrupki, omija gumowe kaczki i odblokowuje stroje. Trójwymiarowa, nocna, sterowana przeciąganiem palca.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="style.css">
+<style>:root{--a:#ff3d81;--b:#ffd23e;--deep:#24145c}
+.cash{display:flex;gap:4px;align-items:center;font-size:18px}.cash i{width:22px;height:22px;color:var(--b)}
+#pw{position:fixed;left:12px;right:12px;top:62px;z-index:2;display:flex;gap:10px;align-items:center;color:#fff;opacity:0;transition:opacity .2s}#pw.on{opacity:1}
+.miss{width:100%;max-width:360px;margin-bottom:10px;text-align:left;background:rgba(18,8,52,.72);border-radius:16px;padding:8px 12px}.miss>div{color:#fff;padding:3px 0;display:grid;grid-template-columns:1fr 84px 36px;gap:10px;align-items:center;font-size:15px}.miss .bar{height:9px;background:rgba(255,255,255,.18)}.miss em{font-style:normal;color:var(--b)}
+.shop{display:flex;gap:10px;overflow-x:auto;width:calc(100% + 36px);margin:0 -18px 14px;padding:4px 18px;touch-action:pan-x;scroll-snap-type:x proximity}.shop button{flex:0 0 108px;scroll-snap-align:center;background:rgba(18,8,52,.72);color:#fff;border-radius:18px;padding:6px 6px 10px;font-size:15px;line-height:1.15}.shop img{width:100%;display:block}.shop .on{background:var(--b);color:var(--ink)}.shop em{display:block;font-style:normal;color:var(--b);font-size:14px}.shop .on em{color:inherit}
+</style></head>
+<body class="menu"><canvas id="c"></canvas>
+<div id="hud"><span class="score" id="score">0 m</span><span class="cash"><i><svg viewBox="0 0 24 24"><path d="M7.500 13.800l6.300-6.300a3.200 3.200 0 1 1 5-2.300 3.200 3.200 0 1 1-2.300 5l-6.300 6.300a3.200 3.200 0 1 1-5 2.300 3.200 3.200 0 1 1 2.300-5z"/></svg></i><b id="cash">0</b></span><span class="sp"></span><span class="lives" id="lives"></span><button class="ic" id="mute"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9zM16 8a5 5 0 0 1 0 8zM17 3.500a9 9 0 0 1 0 17v-2.500a6.500 6.500 0 0 0 0-12z"/></svg></button><button class="ic" id="pause" aria-label="Pauza"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="5" height="16" rx="2"/><rect x="14" y="4" width="5" height="16" rx="2"/></svg></button></div>
+<div id="pw"><span id="pwn"></span><div class="bar"><i id="pwb"></i></div></div><div id="fx"></div><div id="panel"></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script><script src="js/models.js"></script><script src="js/core.js"></script><script src="js/wariant-3.js"></script></body></html>
